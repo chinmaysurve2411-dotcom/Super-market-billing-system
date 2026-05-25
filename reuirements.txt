@@ -1,0 +1,5 @@
+requirements u will need:
+- iostream
+- vector
+- fstream 
+- iomanip
